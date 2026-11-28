@@ -62,6 +62,17 @@ VITE_SUPABASE_PUBLISHABLE_KEY=your-sb-publishable-key
 VITE_AMORA_ICE_SERVERS=[]
 ```
 
+## Cloudflare Pages
+
+The production site is deployed from the `main` branch of `klicklane-hub/amora` to the `amora` Pages project. Add the Supabase variables as Pages secrets so live sign-up and sign-in are enabled:
+
+```bash
+npx wrangler pages secret put VITE_SUPABASE_URL --project-name amora
+npx wrangler pages secret put VITE_SUPABASE_PUBLISHABLE_KEY --project-name amora
+```
+
+If you have multiple Cloudflare accounts, set `CLOUDFLARE_ACCOUNT_ID=d7c1bc3aa4200f08fe31341f3d0e8a24` first. Each secret is entered interactively and never written to source control. Cloudflare rebuilds automatically after the secrets are saved.
+
 ## Build
 
 ```bash
