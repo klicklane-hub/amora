@@ -1048,8 +1048,9 @@ h1, h2, h3 { letter-spacing: -0.035em; }
   .mobile-bottom-nav button { display: flex; flex-direction: column; align-items: center; gap: 3px; border: 0; background: none; color: var(--muted); font-size: 9px; padding: 4px 6px; }
   .mobile-bottom-nav button.active { color: var(--rose-soft); }
   .toast { left: 14px; right: 14px; bottom: 82px; max-width: none; }
-  .landing-header { padding: 18px; }
-  .landing-header-actions .btn:first-child { display: none; }
+  .landing-header { padding: 18px 14px; gap: 12px; }
+  .landing-header-actions { gap: 5px; }
+  .landing-header-actions .btn { padding: 9px 12px; font-size: 12px; }
   .hero { padding: 40px 18px 60px; }
   .hero-copy h1 { font-size: 44px; }
   .hero-visual { min-height: 360px; }
