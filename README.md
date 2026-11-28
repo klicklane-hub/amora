@@ -1,6 +1,6 @@
 # AMORA
 
-AMORA is a premium adults-only social and dating platform built around intention, privacy, and trust. It is the continued evolution of the original MIAMORA project: the Supabase-backed feature surface is preserved, while the interface and application structure have been rebuilt as a modern, responsive product.
+AMORA is a premium adults-only social and dating platform built around intention, privacy, and trust. The Supabase-backed feature surface is preserved, while the interface and application structure have been rebuilt as a modern, responsive product.
 
 ## What is included
 
