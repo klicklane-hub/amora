@@ -244,7 +244,13 @@ export default function App() {
     const { error } = await supabase.auth.resetPasswordForEmail(value, {
       redirectTo: window.location.origin,
     });
-    setMessage(error ? error.message : "Password reset link sent. Check your email.");
+    if (error) {
+      setMessage(error.message);
+      notify(error.message, "error");
+      return;
+    }
+    setMessage(`Password reset link sent to ${value}. Check your inbox and spam folder.`);
+    notify("Password reset link sent. Check your email.");
   };
 
   const signout = async () => {

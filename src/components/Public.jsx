@@ -337,7 +337,7 @@ export function AuthModal({
               Live accounts are unavailable until Supabase is configured. Use “Preview the app” to explore.
             </Notice>
           )}
-          <Notice tone={message?.toLowerCase().includes("created") ? "success" : "error"} onClose={() => setMessage?.("")}>
+          <Notice tone={/created|sent|check your email/i.test(message || "") ? "success" : "error"} onClose={() => setMessage?.("")}>
             {message}
           </Notice>
 
@@ -390,7 +390,7 @@ export function AuthModal({
 
           <div className="auth-links">
             {!signup && (
-              <button onClick={() => { setMode(null); forgot?.(email); }}>Forgot your password?</button>
+              <button onClick={() => forgot?.(email)}>Forgot your password?</button>
             )}
             <button onClick={() => setMode(signup ? "signin" : "signup")}>
               {signup ? "Already have an account? Sign in" : "Need an account? Create one"}
